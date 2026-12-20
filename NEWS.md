@@ -1,5 +1,13 @@
 # RBPEqBind News
 
+## Version 1.0.1
+
+### Documentation
+- `citation("RBPEqBind")`, the package help page, the README and the vignette
+  now cite the published article in Genome Biology
+  (doi:10.1186/s13059-026-04352-z) instead of the bioRxiv preprint. The code
+  does not change.
+
 ## Version 0.99.4
 
 ### Enhancements & Refactoring
